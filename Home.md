@@ -23,7 +23,7 @@ git clone --depth=1 https://github.com/HemanthJabalpuri/android_recovery_realme_
 source build/envsetup.sh
 export ALLOW_MISSING_DEPENDENCIES=true
 export LC_ALL="C"
-lunch omni_${DEVICE}-eng
+lunch omni_RMX2185-eng
 mka recoveryimage
 
 # Get final img file
